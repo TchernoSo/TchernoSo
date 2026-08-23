@@ -12,7 +12,7 @@ Full-Stack Dev 💻 since 2020
 
 projects:
 
-[Influenced by Souls](https://www.influencedbysouls.com/) - a personal development platform on truth, awareness, growth, courage, and compassion — books, reflections, and digital tools for people growing with purpose
+[Influenced by Souls](https://www.influencedbysouls.com/) - My space / My brand — books, reflections, and digital tools for people growing with purpose
 
 [Level Up](https://tchernoso.github.io/level-up) - an interactive learning platform for primary pupils, with English & Maths practice, topic cards, and daily challenges
 
