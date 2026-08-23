@@ -4,7 +4,7 @@ Creative | Educator | Wellbeing Coach | Writer — currently based in London (bo
 
 Teacher @ Primary School · founder of [Influenced by Souls](https://www.influencedbysouls.com/) · building web apps and upgrading people's lifestyles.
 
-Full-Stack Dev 💻 since 2020
+Full-Stack Dev 💻 since 2022
 
 - 🌱 I'm currently working on **Influenced by Souls** — writing, brand assets, and digital tools for people growing with purpose
 - 🧑‍🏫 I'm currently focused on **Building a better world** at planet Earth
