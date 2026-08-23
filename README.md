@@ -1,16 +1,14 @@
-### hi, I'm Tcherno 👋
+### HI Coders, I'm Tcherno 👋
 
-creative | educator | wellbeing coach | writer — based in London 🇬🇧 (born in the Netherlands, raised in Portugal)
+Creative | Educator | Wellbeing Coach | Writer — currently based in London (born in the Netherlands, raised in Portugal)
 
-SEN Teacher Assistant @ Hambrough Primary School · founder of [Influenced by Souls](https://www.influencedbysouls.com/) · building web apps on the side
+Teacher @ Primary School · founder of [Influenced by Souls](https://www.influencedbysouls.com/) · building web apps and upgrading people's lifestyles.
 
-career-ending football injury 🏈 → turned dancer 💃 → turned wellbeing coach 🌱 → turned SEN teacher assistant & coding club lead 👩‍🏫 → turned founder & full-stack builder 💻
-
-I bring calm, structure, and positive energy into every environment I work in — whether supporting children with complex needs, leading a coding club, coaching people through personal growth, or building digital products from scratch.
+Full-Stack Dev 💻 since 2020
 
 - 🌱 I'm currently working on **Influenced by Souls** — writing, brand assets, and digital tools for people growing with purpose
-- 🧑‍🏫 I'm currently focused on **SEN support & teaching** at Hambrough Primary School
-- 💬 Ask me about: web development, wellbeing coaching, and personal growth writing
+- 🧑‍🏫 I'm currently focused on **Building a better world** at planet Earth
+- 💬 Ask me about: web development, wellbeing coaching, and writing
 
 projects:
 
@@ -49,8 +47,8 @@ projects:
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-8B5CF6?style=for-the-badge&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logoColor=white)
 
 **Deploy & Dev Tools**
 
@@ -60,13 +58,4 @@ projects:
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
 ![UptimeRobot](https://img.shields.io/badge/UptimeRobot-70C037?style=for-the-badge&logoColor=white)
 
-**Payments & Creative Tools**
-
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-8B5CF6?style=for-the-badge&logoColor=white)
-![DistroKid](https://img.shields.io/badge/DistroKid-231F20?style=for-the-badge&logo=distrokid&logoColor=white)
-![Suno](https://img.shields.io/badge/Suno-000000?style=for-the-badge&logo=suno&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logoColor=white)
-![Bluesky](https://img.shields.io/badge/Bluesky-1185FE?style=for-the-badge&logo=bluesky&logoColor=white)
-
-📫 tcherno.so@hotmail.com | [LinkedIn](https://www.linkedin.com/in/tcherno-so-638ba9261/)
+📫 [LinkedIn](https://www.linkedin.com/in/tcherno-so-638ba9261/)
