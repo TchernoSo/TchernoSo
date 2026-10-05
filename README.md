@@ -6,8 +6,8 @@ Teacher @ Primary School · founder of [Influenced by Souls](https://www.influen
 
 Full-Stack Dev 💻 since 2022
 
-- 🌱 I'm currently working on **Influenced by Souls** — writing, brand assets, and digital tools for people growing with purpose
-- 🧑‍🏫 I'm currently focused on **Building a better world**
+- 🌱 Currently working on **Influenced by Souls** — writing, brand assets, and digital tools for people growing with purpose
+- 🧑‍🏫 Currently focused on **Building a better world for a better future** - Teaching
 - 💬 Ask me about: web development, wellbeing coaching, and writing
 
 projects:
