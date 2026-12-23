@@ -1,14 +1,12 @@
-### HI Coders, I'm Tcherno 👋
+### HI Coders, Tcherno here 👋
 
-Creative | Educator | Wellbeing Coach | Writer — currently based in London (born in the Netherlands, raised in Portugal)
+Creative since birth | Wellbeing P.Coach since 2021 | Full-Stack Dev 💻 since 2022 | Education Industry since 2023 — currently based in London (born in the Netherlands, raised in Portugal)
 
-Teacher @ Primary School · founder of [Influenced by Souls](https://www.influencedbysouls.com/) · building web apps and upgrading people's lifestyles.
+Teacher @ Primary School · founder of [Influenced by Souls](https://www.influencedbysouls.com/) ·  and upgrading people's lifestyles.
 
-Full-Stack Dev 💻 since 2022
-
-- 🌱 Currently working on **Influenced by Souls** — writing, brand assets, and digital tools for people growing with purpose
-- 🧑‍🏫 Currently focused on **Building a better world for a better future** - Teaching
-- 💬 Ask me about: web development, wellbeing coaching, and writing
+- 🌱 Currently working on **Influenced by Souls** — Life lessons to build a better world
+- 🧑‍🏫 Currently focused on **inspiring young minds for a better future**
+- 💬 Ask me about: web development, wellbeing, and creativity
 
 projects:
 
